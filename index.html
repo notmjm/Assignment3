@@ -73,10 +73,36 @@
       </div>
     </section>
 
+    <section class="section" data-step="radial">
+      <div class="section-text">
+        <h2>3. The day as a 24-hour clock</h2>
+        <p>
+          Crime wrapped around a clock face. Switch between Before and After, or Compare,
+          and watch the sunset line move while the bars stay on clock time.
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Reported Crime by Hour, with Sunset</h3>
+        <p class="card-subtitle">28 days before vs. after each DST transition (2021–2025). Navy bars start after dark.
+        </p>
+        <div id="radial-controls" class="controls"></div>
+        <div id="radial-vis" class="chart"></div>
+        <div class="legend">
+          <div class="legend-item"><span class="legend-swatch" style="background:#D6A34B"></span><span>Hour starts in
+              daylight</span></div>
+          <div class="legend-item"><span class="legend-swatch" style="background:#3e4f6b"></span><span>Hour starts after
+              dark</span></div>
+          <div class="legend-item"><span class="legend-line-swatch dashed"
+              style="border-top-color:#22262b"></span><span>Before (Compare view)</span></div>
+        </div>
+        <p id="radial-caption" class="callout" style="margin-top:12px"></p>
+      </div>
+    </section>
+
     <!-- Section 3: Clock Time vs Hours Since Sunset -->
     <section class="section" data-step="hourly">
       <div class="section-text">
-        <h2>3. Daily schedules stay on clock time</h2>
+        <h2>4. Daily schedules stay on clock time</h2>
         <p>
           By local clock hour, crime curves before and after the transition nearly overlap. Switch to <strong>Hours
             Since Sunset</strong> and the evening peak visibly shifts by an hour under people's routines.
@@ -93,7 +119,7 @@
     <!-- Section 4: Existing Grouped Bar Chart + Placebo Toggle -->
     <section class="section" data-step="totals">
       <div class="section-text">
-        <h2>4. Total crime follows the seasons anyway</h2>
+        <h2>5. Total crime follows the seasons anyway</h2>
         <p>
           Reported crime tends to rise after Spring Forward and fall after Fall Back in four of five years.
           Toggling non-transition placebo dates shows seasonal weather already drives comparable swings.
@@ -132,6 +158,23 @@
       </div>
     </section>
 
+    <section class="section" data-step="offenses">
+      <div class="section-text">
+        <h2>6. Does the type of crime matter?</h2>
+        <p>
+          Each card compares one offense before and after the clock change. Turn on the placebo
+          to see whether any offense moves more than it does on an ordinary date.
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Change by Offense, 28 Days Before vs. After</h3>
+        <p class="card-subtitle">The 12 most frequent offenses, 2021–2025. Gray percentages are within counting noise.
+        </p>
+        <div id="offense-controls" class="controls"></div>
+        <div id="offense-vis"></div>
+      </div>
+    </section>
+
     <section class="section">
       <div class="section-text">
         <h2>Conclusions</h2>
@@ -158,7 +201,9 @@
         <li><strong>Sunrise &amp; Sunset Times</strong> — Computed for NYC (40.7128°N, 74.0060°W) using Python
           <code>astral</code>.
         </li>
-        <li><strong>Inspiration</strong> — Jennifer L. Doleac, Nicholas J. Sanders; Under the Cover of Darkness: How Ambient Light Influences Criminal Activity. The Review of Economics and Statistics 2015; 97 (5): 1093–1103. doi: https://doi.org/10.1162/REST_a_00547
+        <li><strong>Inspiration</strong> — Jennifer L. Doleac, Nicholas J. Sanders; Under the Cover of Darkness: How
+          Ambient Light Influences Criminal Activity. The Review of Economics and Statistics 2015; 97 (5): 1093–1103.
+          doi: https://doi.org/10.1162/REST_a_00547
       </ul>
     </footer>
   </main>
@@ -167,6 +212,8 @@
   <script src="https://unpkg.com/scrollama@3.2.0/build/scrollama.min.js"></script>
   <script src="js/script.js"></script>
   <script src="js/story.js"></script>
+  <script src="js/radial.js"></script>
+  <script src="js/offenses.js"></script>
 </body>
 
 </html>
