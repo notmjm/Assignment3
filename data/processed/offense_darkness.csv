@@ -1,0 +1,81 @@
+season,period,time_precision,offense,role,total_crimes,after_dark_crimes,after_dark_pct
+fall,after,all,ASSAULT 3 & RELATED OFFENSES,street,21423,12612,58.87
+fall,after,all,BURGLARY,property,5413,3417,63.13
+fall,after,all,CRIMINAL MISCHIEF & RELATED OF,property,15162,9406,62.04
+fall,after,all,FELONY ASSAULT,street,9964,6052,60.74
+fall,after,all,FORGERY,control,2157,1294,59.99
+fall,after,all,GRAND LARCENY OF MOTOR VEHICLE,property,5160,3633,70.41
+fall,after,all,HARRASSMENT 2,control,31650,15050,47.55
+fall,after,all,PETIT LARCENY,property,42458,17557,41.35
+fall,after,all,ROBBERY,street,6348,4078,64.24
+fall,after,all,THEFT-FRAUD,control,1031,341,33.07
+fall,before,all,ASSAULT 3 & RELATED OFFENSES,street,23049,11898,51.62
+fall,before,all,BURGLARY,property,5486,3228,58.84
+fall,before,all,CRIMINAL MISCHIEF & RELATED OF,property,15752,8683,55.12
+fall,before,all,FELONY ASSAULT,street,10629,5853,55.07
+fall,before,all,FORGERY,control,2094,1087,51.91
+fall,before,all,GRAND LARCENY OF MOTOR VEHICLE,property,5376,3389,63.04
+fall,before,all,HARRASSMENT 2,control,33674,13630,40.48
+fall,before,all,PETIT LARCENY,property,42314,14183,33.52
+fall,before,all,ROBBERY,street,6712,3894,58.02
+fall,before,all,THEFT-FRAUD,control,1115,320,28.7
+spring,after,all,ASSAULT 3 & RELATED OFFENSES,street,21047,9219,43.8
+spring,after,all,BURGLARY,property,5053,2601,51.47
+spring,after,all,CRIMINAL MISCHIEF & RELATED OF,property,16133,7333,45.45
+spring,after,all,FELONY ASSAULT,street,9916,4707,47.47
+spring,after,all,FORGERY,control,2441,1014,41.54
+spring,after,all,GRAND LARCENY OF MOTOR VEHICLE,property,4597,2365,51.45
+spring,after,all,HARRASSMENT 2,control,31147,10115,32.48
+spring,after,all,PETIT LARCENY,property,38283,9644,25.19
+spring,after,all,ROBBERY,street,5346,2596,48.56
+spring,after,all,THEFT-FRAUD,control,1387,283,20.4
+spring,before,all,ASSAULT 3 & RELATED OFFENSES,street,19771,10523,53.22
+spring,before,all,BURGLARY,property,5230,3068,58.66
+spring,before,all,CRIMINAL MISCHIEF & RELATED OF,property,15582,8362,53.66
+spring,before,all,FELONY ASSAULT,street,9197,5071,55.14
+spring,before,all,FORGERY,control,2430,1287,52.96
+spring,before,all,GRAND LARCENY OF MOTOR VEHICLE,property,4285,2611,60.93
+spring,before,all,HARRASSMENT 2,control,29499,12229,41.46
+spring,before,all,PETIT LARCENY,property,38013,12961,34.1
+spring,before,all,ROBBERY,street,5413,3084,56.97
+spring,before,all,THEFT-FRAUD,control,1318,352,26.71
+fall,after,precise_60m,ASSAULT 3 & RELATED OFFENSES,street,18944,11161,58.92
+fall,after,precise_60m,BURGLARY,property,3008,2081,69.18
+fall,after,precise_60m,CRIMINAL MISCHIEF & RELATED OF,property,8632,5233,60.62
+fall,after,precise_60m,FELONY ASSAULT,street,8633,5221,60.48
+fall,after,precise_60m,FORGERY,control,1852,1153,62.26
+fall,after,precise_60m,GRAND LARCENY OF MOTOR VEHICLE,property,1939,1373,70.81
+fall,after,precise_60m,HARRASSMENT 2,control,26064,12420,47.65
+fall,after,precise_60m,PETIT LARCENY,property,27339,10557,38.62
+fall,after,precise_60m,ROBBERY,street,5769,3697,64.08
+fall,after,precise_60m,THEFT-FRAUD,control,301,94,31.23
+fall,before,precise_60m,ASSAULT 3 & RELATED OFFENSES,street,20434,10521,51.49
+fall,before,precise_60m,BURGLARY,property,3056,2002,65.51
+fall,before,precise_60m,CRIMINAL MISCHIEF & RELATED OF,property,8801,4741,53.87
+fall,before,precise_60m,FELONY ASSAULT,street,9191,5089,55.37
+fall,before,precise_60m,FORGERY,control,1813,985,54.33
+fall,before,precise_60m,GRAND LARCENY OF MOTOR VEHICLE,property,1870,1271,67.97
+fall,before,precise_60m,HARRASSMENT 2,control,27612,11119,40.27
+fall,before,precise_60m,PETIT LARCENY,property,27367,8195,29.94
+fall,before,precise_60m,ROBBERY,street,6082,3524,57.94
+fall,before,precise_60m,THEFT-FRAUD,control,327,83,25.38
+spring,after,precise_60m,ASSAULT 3 & RELATED OFFENSES,street,18568,8095,43.6
+spring,after,precise_60m,BURGLARY,property,2825,1728,61.17
+spring,after,precise_60m,CRIMINAL MISCHIEF & RELATED OF,property,8988,4095,45.56
+spring,after,precise_60m,FELONY ASSAULT,street,8543,4020,47.06
+spring,after,precise_60m,FORGERY,control,2136,903,42.28
+spring,after,precise_60m,GRAND LARCENY OF MOTOR VEHICLE,property,1684,992,58.91
+spring,after,precise_60m,HARRASSMENT 2,control,25191,8105,32.17
+spring,after,precise_60m,PETIT LARCENY,property,24557,5576,22.71
+spring,after,precise_60m,ROBBERY,street,4827,2328,48.23
+spring,after,precise_60m,THEFT-FRAUD,control,414,64,15.46
+spring,before,precise_60m,ASSAULT 3 & RELATED OFFENSES,street,17364,9148,52.68
+spring,before,precise_60m,BURGLARY,property,2997,1991,66.43
+spring,before,precise_60m,CRIMINAL MISCHIEF & RELATED OF,property,8652,4497,51.98
+spring,before,precise_60m,FELONY ASSAULT,street,7861,4303,54.74
+spring,before,precise_60m,FORGERY,control,2124,1173,55.23
+spring,before,precise_60m,GRAND LARCENY OF MOTOR VEHICLE,property,1650,1031,62.48
+spring,before,precise_60m,HARRASSMENT 2,control,23918,9907,41.42
+spring,before,precise_60m,PETIT LARCENY,property,24521,7794,31.79
+spring,before,precise_60m,ROBBERY,street,4882,2771,56.76
+spring,before,precise_60m,THEFT-FRAUD,control,399,91,22.81

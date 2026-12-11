@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NYC Crime and Daylight Saving Time</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <main class="container">
+    <header class="page-header">
+      <h1>Does Daylight Saving Time Increase Crime in New York City?</h1>
+      <p class="summary">
+        Clocks jump an hour twice a year, while the sun keeps its own schedule.
+        Using 2.67 million NYPD complaints from 2021 to 2025, we look at whether moving sunset shifts when crimes happen
+        relative to darkness.
+      </p>
+    </header>
+
+    <!-- 1. Sunset over time -->
+    <section class="section" data-step="sunset">
+      <div class="section-text">
+        <h2>1. The clock moves; the sun doesn't</h2>
+        <p>
+          In March and November, Daylight Saving Time abruptly moves local sunset by one hour overnight.
+          Scrub the slider below to watch New York City's sunset time and the background shift across the year.
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">NYC Local Sunset Across 2025</h3>
+        <p class="card-subtitle">Astronomical sunset (40.71°N, 74.01°W) jumps +1h on March 9 and -1h on November 2.</p>
+        <div class="slider-row">
+          <label for="sunset-slider"><strong>Date:</strong></label>
+          <input id="sunset-slider" type="range" min="0" max="364" value="305" />
+          <span id="sunset-readout" class="readout">2025-11-02</span>
+          <button id="sunset-spring" type="button">Spring</button>
+          <button id="sunset-fall" type="button">Fall</button>
+        </div>
+        <div id="sunset-vis" class="chart"></div>
+        <div class="legend">
+          <div class="legend-item">
+            <span class="legend-swatch" style="background:#D6A34B"></span>
+            <span>Daylight Saving Time (later sunsets)</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-swatch" style="background:#3e4f6b"></span>
+            <span>Standard Time (earlier sunsets)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 100-Icon Unit Chart -->
+    <section class="section" data-step="dots">
+      <div class="section-text">
+        <h2>2. More evening hours fall into darkness</h2>
+        <p>
+          In the 28 days after Fall Back, the share of NYPD complaints occurring after dark jumps from 46.5% to 53.4%;
+          after Spring Forward, it drops from 46.5% to 37.7%.
+        </p>
+        <p class="callout">
+          Note: This measures when reported incidents fall relative to sunset, not whether clock changes cause
+          additional crime.
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Share of Crimes After Dark (2021–2025)</h3>
+        <p class="card-subtitle">Each icon equals 1% of reported crimes (sun = daylight, moon = after dark).</p>
+        <div id="dots-controls" class="controls"></div>
+        <div id="dots-vis" class="chart"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Clock Time vs Hours Since Sunset -->
+    <section class="section" data-step="hourly">
+      <div class="section-text">
+        <h2>3. Daily schedules stay on clock time</h2>
+        <p>
+          By local clock hour, crime curves before and after the transition nearly overlap. Switch to <strong>Hours
+            Since Sunset</strong> and the evening peak visibly shifts by an hour under people's routines.
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Reported Crime by Hour: Clock Time vs. Solar Time</h3>
+        <p class="card-subtitle">Comparing 28 days before vs. 28 days after each DST transition (2021–2025).</p>
+        <div id="hourly-controls" class="controls"></div>
+        <div id="hourly-vis" class="chart"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Existing Grouped Bar Chart + Placebo Toggle -->
+    <section class="section" data-step="totals">
+      <div class="section-text">
+        <h2>4. Total crime follows the seasons anyway</h2>
+        <p>
+          Reported crime tends to rise after Spring Forward and fall after Fall Back in four of five years.
+          Toggling non-transition placebo dates shows seasonal weather already drives comparable swings.
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">How does crime change when the clocks change?</h3>
+        <p class="card-subtitle">Reported crimes in the 28 days before and after DST transitions (2021–2025).</p>
+        <div class="controls">
+          <button id="spring" type="button">Spring Forward</button>
+          <button id="fall" class="active" type="button">Fall Back</button>
+          <button id="placebo-toggle" type="button" aria-pressed="false">Show Non-DST Placebo</button>
+        </div>
+        <p id="season-description"></p>
+        <div id="vis"></div>
+        <div id="legend">
+          <div class="legend-item">
+            <span id="before-color" class="legend-swatch"></span>
+            <div>
+              <strong id="before-label"></strong><br />
+              <small id="before-description"></small>
+            </div>
+          </div>
+          <div class="legend-item">
+            <span id="after-color" class="legend-swatch"></span>
+            <div>
+              <strong id="after-label"></strong><br />
+              <small id="after-description"></small>
+            </div>
+          </div>
+        </div>
+        <p class="note">
+          Percentages show the change from 28 days before to 28 days after. Placebo windows compare non-DST Sundays 7
+          weeks away (late April and mid-September).
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-text">
+        <h2>Conclusions</h2>
+        <p>
+          We didn't find evidence that clock changes affect crime. The after-dark share of crime shifts the way you'd
+          expect (up after Fall Back, down after Spring Forward), but those shifts are smaller than what we see in our
+          non-DST placebo periods. Total crime also rises after Spring Forward and falls after Fall Back in most years,
+          but that lines up with normal seasonal trends. Overall, the season seems to drive changes in crime, not the
+          clock change, and darkness may simply move with the seasons rather than cause the shifts.
+        </p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <h3>Sources &amp; Acknowledgments</h3>
+      <p>
+        Built with D3.js v7 and Scrollama. Figures are descriptive summaries of reported NYPD complaints and do not
+        isolate causal effects from weather, holidays, or seasonal behavior.
+      </p>
+      <ul>
+        <li><strong>NYPD Complaint Data Historic</strong> — NYC Open Data (2,675,174 rows, 2021–2025).</li>
+        <li><strong>NYC Police Precincts</strong> — NYC Open Data / Department of City Planning
+          (<code>y76i-bdw7</code>).</li>
+        <li><strong>Sunrise &amp; Sunset Times</strong> — Computed for NYC (40.7128°N, 74.0060°W) using Python
+          <code>astral</code>.
+        </li>
+        <li><strong>Inspiration</strong> — Jennifer L. Doleac, Nicholas J. Sanders; Under the Cover of Darkness: How Ambient Light Influences Criminal Activity. The Review of Economics and Statistics 2015; 97 (5): 1093–1103. doi: https://doi.org/10.1162/REST_a_00547
+      </ul>
+    </footer>
+  </main>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://unpkg.com/scrollama@3.2.0/build/scrollama.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/story.js"></script>
+</body>
+
+</html>

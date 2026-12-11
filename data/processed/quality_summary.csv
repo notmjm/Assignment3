@@ -1,0 +1,8 @@
+metric,value
+all_rows,2675174
+missing_or_invalid_start_date,0
+missing_or_invalid_start_time,0
+missing_end_datetime,168844
+invalid_duration,2
+precise_time_60min_or_less,1915338
+uncertain_time_over_60min,590990
